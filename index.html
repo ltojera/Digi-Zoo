@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digi-Zoo - Online Adventure with Philippine Animals</title>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>🎀 Digi-Zoo</h1>
+        <p>Online Adventure with Philippine Animals</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Homepage</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><select onchange="location = this.value">
+                    <option>Animals</option>
+                    <option value="tarsier.html">Tarsier</option>
+                    <option value="cobra.html">Philippine Cobra</option>
+                    <option value="crocodile.html">Philippine Crocodile</option>
+                    <option value="tamaraw.html">Tamaraw</option>
+                    <option value="eagle.html">Philippine Eagle</option>
+                    <option value="turtle.html">Philippine Turtle</option>
+                </select></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h3>Hello, Little Adventurers!</h3>
+        <p>
+            Welcome to Digi-Zoo where you can meet and interact and learn about Philippine animals right through your screen!
+        </p>
+        <p>
+            In this online zoo, you can click on the animals so you can discover a lot of fun facts about them! See which interests you and which is your favorite!
+        </p>
+
+        <figure>
+            <img src="img/homepageAnimals.png" alt="zooPic" width="960" height="540" usemap="#zooPic">
+        </figure>
+
+        <map name="zooPic">
+            <area shape="rect" coords="1, 93, 185, 249" alt="Tarsier" href="tarsier.html">
+            <area shape="rect" coords="732, 357, 872, 515" alt="Cobra" href="cobra.html">
+            <area shape="rect" coords="159, 354, 415, 474" alt="Crocodile" href="crocodile.html">
+            <area shape="rect" coords="280, 199, 489, 350" alt="Tamaraw" href="tamaraw.html">
+            <area shape="rect" coords="821, 92, 937, 220" alt="Eagle" href="eagle.html">
+            <area shape="rect" coords="595, 265, 723, 401" alt="Turtle" href="turtle.html">
+        </map>
+
+        <section class="mobile-zoo">
+            <a href="tarsier.html">
+                <img src="img/tarsier.jpg" alt="Tarsier">
+            </a>
+            <a href="cobra.html">
+                <img src="img/philippineCobra.png" alt="Philippine Cobra">
+            </a>
+            <a href="crocodile.html">
+                <img src="img/philippineCrocodile.jpg" alt="Philippine Crocodile">
+            </a>
+            <a href="tamaraw.html">
+                <img src="img/tamaraw.jpg" alt="Tamaraw">
+            </a>
+            <a href="eagle.html">
+                <img src="img/philippineEagle.jpg" alt="Philippine Eagle">
+            </a>
+            <a href="turtle.html">
+                <img src="img/philippineTurtle.jpg" alt="Philippine Turtle">
+            </a>
+        </section>
+
+        <p>
+            This website is made for pre-schoolers learning about Philippine Animals.
+        </p>
+    </main>
+
+    <footer>
+        <p>Pretty Princesses</p>
+    </footer>
+
+</body>
+
+</html>
